@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "testmenumod",
+  "version": "${version}",
+  "name": "Test Menu Mod",
+  "description": "Проверочный мод: открывает пустое меню с текстом \"все работает\" на Right Shift.",
+  "authors": [
+    "Player"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.testmod.TestMenuModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
